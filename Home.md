@@ -4,7 +4,8 @@
 This app depends on keyboard [scancodes](https://en.wikipedia.org/wiki/Scancode). 
 By default you need to be root to access the scancodes as they are on driver 
 level on Linux. What you can do is having read access to the files that offer 
-the scancodes, for this you need to see who owns `/dev/input` stuff:
+the scancodes; for this you need to see the file permissions of  `/dev/input` 
+stuff:
 ```bash
 ls -la /dev/input
 total 0
