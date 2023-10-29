@@ -41,7 +41,7 @@ This will give write access to `/dev/input` stuff. If you are not okay with this
 consider adding a new user with a distinct password just to run the project. 
 You would add this user to the `input` group, but not your primary user.
 ### Manual Installation
-Same as Windows' [Manual Installation guide](wiki#manual-installation-1). Follow the steps given for manual 
+Same as Windows' [Manual Installation guide](#manual-installation-1). Follow the steps given for manual 
 installation on Windows once you have access to `/dev/input`.
 ## Windows
 ### Manual Installation
