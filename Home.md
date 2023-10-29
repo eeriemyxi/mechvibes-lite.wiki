@@ -38,9 +38,10 @@ Here `eeriemyxi` is the username.
 #### Note
 This will give write access to `/dev/input` stuff. If you are not okay with this, 
 consider adding a new user with a distinct password just to run the project. 
-You would add this account to the `input` account, but now your primary account.
+You would add this user to the `input` group, but not your primary user.
 ### Manual Installation
-Same as Windows' Manual Installation guide. Follow the steps given for manual installation on Windows once you have access to `/dev/input`.
+Same as Windows' Manual Installation guide. Follow the steps given for manual 
+installation on Windows once you have access to `/dev/input`.
 ## Windows
 ### Manual Installation
 #### Dependencies
