@@ -1,6 +1,6 @@
 # Installation
 ## Linux
-### Manual Installation
+### Crucial Steps
 This app depends on keyboard [scancodes](https://en.wikipedia.org/wiki/Scancode). 
 By default you need to be root to access the scancodes as they are on driver 
 level on Linux. What you can do is having read access to the files that offer 
@@ -39,8 +39,8 @@ Here `eeriemyxi` is the username.
 This will give write access to `/dev/input` stuff. If you are not okay with this, 
 consider adding a new user with a distinct password just to run the project. 
 You would add this account to the `input` account, but now your primary account.
-#### Steps
-Follow the steps given for manual installation for Windows once you have access to `/dev/input`.
+### Manual Installation
+Same as Windows' Manual Installation guide. Follow the steps given for manual installation on Windows once you have access to `/dev/input`.
 ## Windows
 ### Manual Installation
 #### Dependencies
