@@ -61,3 +61,9 @@ run `poetry shell` before doing `poetry install`.
 Other operating systems are not supported. I would have added support for Darwin, 
 but I cannot afford the environment to test it out on. I will gladly accept 
 contributions though.
+
+# Usage
+[...]
+
+# Configuration
+[...]
