@@ -31,8 +31,9 @@ This will give write access to `/dev/input` stuff. If you are not okay with this
 consider adding a new user with a distinct password just to run the project. 
 You would add this user to the `input` group, but not your primary user.
 ### Manual Installation
-Same as Windows' [Manual Installation guide](#manual-installation-1). Follow the steps given for manual 
-installation on Windows once you have access to `/dev/input`.
+Same as Windows' [Manual Installation guide](#manual-installation-1). 
+Follow the steps given for manual installation on Windows once you have access 
+to `/dev/input`.
 ## Windows
 ### Manual Installation
 #### Dependencies
@@ -53,7 +54,8 @@ Install the dependencies of the project and the project itself:
 ```
 poetry install
 ```
-Done! Now you should be able do use the app (try `mvibes run`).
+Done! Now you should be able to use the app (try `mvibes run`).
+If you would like to use install it in a virtual environment, run `poetry shell` before doing `poetry install`.
 ## Others
 Other operating systems are not supported. I'd have added support for Darwin, 
 but I can't afford the environment to test it out on. I will gladly accept 
