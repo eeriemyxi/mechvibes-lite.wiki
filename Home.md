@@ -18,17 +18,7 @@ crw-rw----  1 root input 13, 65 Oct 29 14:47 event1
 crw-rw----  1 root input 13, 74 Oct 29 14:47 event10
 crw-rw----  1 root input 13, 75 Oct 29 14:47 event11
 crw-rw----  1 root input 13, 76 Oct 29 14:47 event12
-crw-rw----  1 root input 13, 66 Oct 29 14:47 event2
-crw-rw----  1 root input 13, 67 Oct 29 14:47 event3
-crw-rw----  1 root input 13, 68 Oct 29 14:47 event4
-crw-rw----  1 root input 13, 69 Oct 29 14:47 event5
-crw-rw----  1 root input 13, 70 Oct 29 14:47 event6
-crw-rw----  1 root input 13, 71 Oct 29 14:47 event7
-crw-rw----  1 root input 13, 72 Oct 29 14:47 event8
-crw-rw----  1 root input 13, 73 Oct 29 14:47 event9
-crw-rw----  1 root input 13, 63 Oct 29 14:47 mice
-crw-rw----  1 root input 13, 32 Oct 29 14:47 mouse0
-crw-rw----  1 root input 13, 33 Oct 29 14:47 mouse1
+...
 ```
 So, as you can see the files are owned by `root` and the group is `input`.
 You simply have to add your user to the `input` group:
