@@ -59,5 +59,5 @@ If you would like to use install it in a virtual environment,
 run `poetry shell` before doing `poetry install`.
 ## Others
 Other operating systems are not supported. I would have added support for Darwin, 
-but I can't afford the environment to test it out on. I will gladly accept 
+but I cannot afford the environment to test it out on. I will gladly accept 
 contributions though.
