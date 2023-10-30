@@ -1,6 +1,7 @@
 # Installation
 ## Linux
 ### Crucial Steps
+#### Getting File Permissions Right
 This app depends on keyboard [scancodes](https://en.wikipedia.org/wiki/Scancode). 
 By default you need to be root to access the scancodes as they are on driver 
 level on Linux. What you can do is having read access to the files that offer 
@@ -26,10 +27,38 @@ You simply have to add your user to the `input` group:
 # usermod -a -G input eeriemyxi
 ```
 Here `eeriemyxi` is the username.
-#### Note
+##### Note
 This will give write access to `/dev/input` stuff. If you are not okay with this, 
 consider adding a new user with a distinct password just to run the project. 
 You would add this user to the `input` group, but not your primary user.
+#### Identifying Your Device
+Now that you have access to the input events of _all_ devices, the next logical 
+thing to do is to know which out of the events is the one you're looking for.
+For that, you'll have to see the names of the USB devices and their IDs:
+```
+# evtest
+No device specified, trying to scan all of /dev/input/event*
+Available devices:
+/dev/input/event0:	Power Button
+/dev/input/event1:	Lid Switch
+/dev/input/event10:	BY Tech Gaming Keyboard Mouse
+/dev/input/event11:	Wireless hotkeys
+/dev/input/event12:	PC Speaker
+...
+/dev/input/event6:	BY Tech Gaming Keyboard
+/dev/input/event7:	BY Tech Gaming Keyboard System Control
+/dev/input/event8:	BY Tech Gaming Keyboard Consumer Control
+/dev/input/event9:	BY Tech Gaming Keyboard
+Select the device event number [0-18]:
+```
+##### Note
+If `evtest` program is unavailable, please see how to it install it for
+your Linux distribution. (Search something like "evtest for \<distro name\>")
+
+Once you have identified your keyboard, you should enter the ID in the prompt
+and try typing something on your keyboard then see the logs to confirm the
+event is working (otherwise try another one). In my case, I had to check both
+`6` and `9`.
 ### Manual Installation
 Same as Windows' [Manual Installation guide](#manual-installation-1). 
 Follow the steps given for manual installation on Windows once you have access 
