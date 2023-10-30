@@ -117,9 +117,9 @@ contributions though.
 
 # Configuration
 - `core` section contains information that is crucial to the app.
-- `core.input_event_code` is to specify the the input event id of your device.
-Only applicable for Linux users. See [Identifying Your Device](#identifying-your-device)
-for more information.
-- `active_theme` contains information for the currently active theme.
-- `active_theme.id` is used to specify the name of the theme. It checks your configuraton
-folder's `themes` folder for the theme.
+  - `core.input_event_code` is to specify the the input event id of your 
+  device. Only applicable for Linux users. See 
+  [Identifying Your Device](#identifying-your-device) for more information.
+- `active_theme` section contains information for the currently active theme.
+  - `active_theme.id` is used to specify the name of the theme. It checks your 
+   configuration folder's `themes` folder for the theme.
