@@ -139,6 +139,8 @@ As for what this folder is for, it is expected that you will keep your keyboard
 themes there.
 
 ## `configuration.yml`
+This is the configuration file.
+
 - `core` section contains information that is crucial to the app.
   - `core.input_event_code` is to specify the the input event id of your 
   device. Only applicable for Linux users. See 
