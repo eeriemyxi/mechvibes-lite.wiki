@@ -124,6 +124,7 @@ It will look for your configuration files in
 * `$XDG_CONFIG_HOME/mechvibes-lite/`
 * `/home/$USER/.config/mechvibes-lite/`
 * Where the package was installed.
+
 In the same order as the list.
 
 #### Windows
