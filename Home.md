@@ -116,6 +116,28 @@ contributions though.
 [...]
 
 # Configuration
+## Configuration Files
+### Paths
+#### Linux
+It will look for your configuration files in
+* `/etc/mechvibes-lite/`
+* `$XDG_CONFIG_HOME/mechvibes-lite/`
+* `/home/$USER/.config/mechvibes-lite/`
+* Where the package was installed.
+In the same order as the list.
+
+#### Windows
+It will look for your configuration files in `%APPDATA%/mechvibes-lite/` and if
+it fails to find them there, it will default to the directory where the package
+was installed.
+## `themes`
+This is a folder that the application expects that you'd have if you decide have
+your configuration file in another location than the default one.
+
+As for what this folder is for, it is expected that you will keep your keyboard
+themes there.
+
+## `configuration.yml`
 - `core` section contains information that is crucial to the app.
   - `core.input_event_code` is to specify the the input event id of your 
   device. Only applicable for Linux users. See 
