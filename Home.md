@@ -104,7 +104,7 @@ poetry install
 ```
 
 Done! Now you should be able to use the app (try `mvibes run`).
-If you would like to use install it in a virtual environment, 
+If you would like to install it in a virtual environment, 
 run `poetry shell` before doing `poetry install`.
 
 ## Others
