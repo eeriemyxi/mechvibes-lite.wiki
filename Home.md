@@ -81,31 +81,21 @@ to `/dev/input`.
 ### Manual Installation
 
 #### Dependencies
-- Poetry `1.6` or newer.
-  - See: https://python-poetry.org/docs/#installation
 - Python `3.10` or newer.
   - See: https://www.python.org/downloads/
 
 #### Steps
-Clone the `main` branch:
-
+##### First Method
 ```
-git clone https://github.com/eeriemyxi/mechvibes-lite
+git clone --depth 1 --branch main <REPO URL> mechvibes-lite
+pip install ./mechvibes-lite
 ```
-
-Change the current working directory to the repository:
+##### Second Method
 ```
-cd mechvibes-lite
-```
-
-Install the dependencies of the project and the project itself:
-```
-poetry install
+pip install git+<REPO URL>@main
 ```
 
 Done! Now you should be able to use the app (try `mvibes run`).
-If you would like to install it in a virtual environment, 
-run `poetry shell` before doing `poetry install`.
 
 ## Others
 Other operating systems are not supported. I would have added support for Darwin, 
